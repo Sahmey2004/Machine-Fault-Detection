@@ -1,0 +1,11 @@
+Rank,Fan_Feature,Fan_Feature_Type,Fan_MeanAbsSHAP,Pump_Feature,Pump_Feature_Type,Pump_MeanAbsSHAP,Same_Feature
+1,rms_mean,RMS energy,3.232617,mfcc_23_mean,MFCC,2.213056,False
+2,mfcc_18_mean,MFCC,0.709899,rms_mean,RMS energy,1.685173,False
+3,mfcc_37_mean,MFCC,0.602315,mfcc_39_mean,MFCC,1.491616,False
+4,mfcc_13_mean,MFCC,0.509431,bandwidth_std,Spectral bandwidth,1.431774,False
+5,mfcc_32_mean,MFCC,0.469073,rms_std,RMS energy,1.384095,False
+6,mfcc_5_mean,MFCC,0.46546,mfcc_4_std,MFCC,1.368745,False
+7,mfcc_33_mean,MFCC,0.395512,mfcc_25_mean,MFCC,1.330358,False
+8,mfcc_29_mean,MFCC,0.389197,mfcc_11_mean,MFCC,1.323465,False
+9,mfcc_15_std,MFCC,0.366525,mfcc_11_std,MFCC,1.275667,False
+10,chroma_7_mean,Chroma,0.32299,mfcc_5_mean,MFCC,1.089136,False

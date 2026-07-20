@@ -1,0 +1,17 @@
+Machine,Experiment,Model,AUC-ROC,Macro F1,Anomaly F1
+fan,random_split,Logistic Regression,0.7869,0.6972,0.8392
+fan,random_split,Random Forest,0.9137,0.7807,0.9209
+fan,random_split,XGBoost,0.9621,0.8557,0.9377
+fan,random_split,Isolation Forest (unsup.),0.4969,0.2217,0.0973
+fan,cross_machine,Logistic Regression,0.491,0.4819,0.6438
+fan,cross_machine,Random Forest,0.8364,0.5556,0.8783
+fan,cross_machine,XGBoost,0.8619,0.7331,0.8916
+fan,cross_machine,Isolation Forest (unsup.),0.4418,0.2256,0.1021
+pump,random_split,Logistic Regression,0.9378,0.8482,0.8494
+pump,random_split,Random Forest,0.9441,0.856,0.856
+pump,random_split,XGBoost,0.9656,0.883,0.8889
+pump,random_split,Isolation Forest (unsup.),0.6049,0.3673,0.1161
+pump,cross_machine,Logistic Regression,0.7062,0.5917,0.6638
+pump,cross_machine,Random Forest,0.5633,0.3994,0.6295
+pump,cross_machine,XGBoost,0.5713,0.4463,0.6019
+pump,cross_machine,Isolation Forest (unsup.),0.4093,0.4049,0.2361

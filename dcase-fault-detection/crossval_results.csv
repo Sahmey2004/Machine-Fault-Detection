@@ -1,0 +1,4 @@
+Model,Mean AUC,Std AUC
+Logistic Regression,0.8166,0.0241
+Random Forest,0.9199,0.0326
+XGBoost,0.9533,0.0218

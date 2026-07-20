@@ -1,0 +1,18 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Dataset (download separately, see README)
+dcase-fault-detection/dc2020task2.zip
+dcase-fault-detection/dc2020task2/
+
+# Derived / cache artifacts (regenerate via pipeline.py)
+dcase-fault-detection/features_cache/
+
+# Logs
+dcase-fault-detection/*.log
