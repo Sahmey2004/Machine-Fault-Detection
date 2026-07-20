@@ -1,4 +1,4 @@
-# Industrial Machine Fault Detection 
+# Industrial Machine Fault Detection
 
 Project Members: Sahmey Raiyan Khan, Syrena Vo, Aditya Yogesh
 
