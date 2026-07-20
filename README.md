@@ -1,4 +1,6 @@
-# DCASE 2020 Task 2 — Fan & Pump Fault Detection
+# Industrial Machine Fault Detection 
+
+Project Members: Sahmey Raiyan Khan, Syrena Vo, Aditya Yogesh
 
 Audio-based machine fault detection: given a recording of a factory fan or pump, classify whether the machine is operating **normally** or **anomalously** (developing a fault), purely from sound.
 
