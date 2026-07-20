@@ -13,6 +13,15 @@ This is an end-to-end anomaly detection pipeline built on the [DCASE 2020 Task 2
 
 The goal is predictive maintenance: catching a failing fan or pump from its sound before it breaks, and understanding *which* acoustic signatures are reliable indicators across different physical units of the same machine type.
 
+## Approach at a glance
+
+1. **Signal → features**: each 10s WAV clip is converted into a 102-dim feature vector (MFCCs, spectral centroid/rolloff/bandwidth, zero-crossing rate, RMS energy, chroma) using `librosa` — no raw audio or deep spectrogram models, so the pipeline is fast and the features stay interpretable.
+2. **Class imbalance handling**: anomalies are a minority class in the labeled test set, so **SMOTE** oversampling and class-weighted loss (`class_weight='balanced'` / `scale_pos_weight`) are applied before fitting.
+3. **Model comparison**: four models are trained and benchmarked head-to-head — **Logistic Regression** and **Random Forest** as baselines, **XGBoost** as the strongest supervised model, and **Isolation Forest** as an unsupervised anomaly-detection baseline trained only on normal sounds (the label-free, real-world-realistic setting).
+4. **Two evaluation regimes**: a standard random 70/30 split, and a harder **cross-machine generalisation** split (train on machine units id_00/id_02, test on unseen units id_04/id_06) to check whether a model actually learns transferable fault signatures rather than memorizing individual machines.
+5. **Model selection by evidence, not defaults**: XGBoost wins in-distribution, but Logistic Regression turns out to generalise better across machine units for the pump — the two experiments are compared directly to justify picking a different model per deployment scenario rather than a single "best" one.
+6. **Explainability with SHAP**: rather than treating the winning model as a black box, SHAP values are computed to identify exactly which acoustic features drive each model's decisions, and to explain *why* generalisation succeeds for one machine type and fails for another.
+
 ## Project structure
 
 ```
