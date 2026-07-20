@@ -15,6 +15,15 @@ This is an end-to-end anomaly detection pipeline built on the [DCASE 2020 Task 2
 
 The goal is predictive maintenance: catching a failing fan or pump from its sound before it breaks, and understanding *which* acoustic signatures are reliable indicators across different physical units of the same machine type.
 
+## How it works (quick summary)
+
+1. Turn each sound clip into numbers — extract 102 audio features (pitch, loudness, tone) per clip.
+2. Balance the data — anomalies are rare, so we oversample them (SMOTE) before training.
+3. Train and compare 4 models — Logistic Regression, Random Forest, XGBoost, and Isolation Forest (unsupervised).
+4. Stress-test generalisation — check accuracy on machines the model has never seen before, not just a random split.
+5. Pick the best model per case — XGBoost wins overall, but Logistic Regression generalises better for pumps.
+6. Explain the predictions — use SHAP to show exactly which sound features each model relies on.
+
 ## Project structure
 
 ```
